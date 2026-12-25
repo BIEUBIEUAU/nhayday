@@ -1,0 +1,6 @@
+{
+  "name": "Anh Khôi Vui Khỏe",
+  "description": "Ứng dụng luyện tập nhảy dây vui nhộn với camera trước, AI đếm nhảy trên thiết bị, nhạc nghỉ 5 phút và phần thưởng thú vị.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

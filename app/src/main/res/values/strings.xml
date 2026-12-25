@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Anh Khôi Vui Khỏe</string>
+    <string name="nav_home">Trang chủ</string>
+    <string name="nav_collection">Bộ sưu tập</string>
+    <string name="nav_stats">Thống kê</string>
+    <string name="nav_settings">Cài đặt</string>
+    <string name="btn_start">BẮT ĐẦU</string>
+    <string name="btn_skip_rest">BỎ QUA NGHỈ</string>
+    <string name="btn_end_session">KẾT THÚC BUỔI TẬP</string>
+    <string name="rest_complete_title">BẠN ĐÃ HOÀN THÀNH MỘT LƯỢT!</string>
+    <string name="save_video_dialog_title">BẠN CÓ MUỐN LƯU VIDEO BUỔI TẬP KHÔNG?</string>
+    <string name="btn_save_video">LƯU VIDEO</string>
+    <string name="btn_dont_save_video">KHÔNG LƯU</string>
+</resources>
